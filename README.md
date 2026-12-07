@@ -22,7 +22,7 @@ Je l'ai fait tester par deux agents IA aux droits séparés. L'application tourn
 
 ### Clarveo
 
-Une fois par mois Claude et GPT débattent pour produire des plans d'allocation. Pour chaque profil le débat est lancé trois fois et un vote à majorité stricte tranche. En cas d'égalité rien n'est publié. Chaque plan est scellé par OpenTimestamps puis publié avec un mois de décalage dans [clarveo-track-record](https://github.com/cycy958/clarveo-track-record).
+Bêta publique de mai à décembre 2026. Une fois par mois Claude et GPT débattent pour produire des plans d'allocation. Pour chaque profil le débat est lancé trois fois et un vote à majorité stricte tranche. En cas d'égalité rien n'est publié. Chaque plan est scellé par OpenTimestamps puis publié avec un mois de décalage dans [clarveo-track-record](https://github.com/cycy958/clarveo-track-record).
 
 ## Me joindre
 
