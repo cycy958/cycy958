@@ -8,9 +8,9 @@ Je conçois des logiciels que des agents IA développent. J'écris les spécific
 
 ### Lunero
 
-Projet d'édition logicielle que j'ai cofondé : un logiciel de gestion de cabinet pour la médecine esthétique, qui garde les données chez le médecin (Rust, Tauri, React, SQLite). Un cabinet parisien s'en sert chaque jour depuis septembre 2026. Le site : [lunero.fr](https://lunero.fr).
+Projet d'édition logicielle que j'ai cofondé : un logiciel de gestion de cabinet pour la médecine esthétique, qui garde les données chez le médecin (Rust, Tauri, React, SQLite). Le site : [lunero.fr](https://lunero.fr).
 
-Je l'ai fait tester par deux agents IA aux droits séparés. L'application tourne dans une VM coupée d'internet et aucun des deux ne voit le code. Pour les mettre à l'épreuve j'ai caché 18 défauts. Ils ont tous été détectés. Les agents ont ensuite trouvé 9 vrais défauts sur des versions livrées que les 1 500 tests par scripts n'avaient pas vus.
+J'ai d'abord livré un logiciel sur mesure à un cabinet médical parisien qui s'en sert chaque jour depuis fin août 2026. Je l'ai fait tester par trois agents IA aux droits séparés. L'application tourne dans une VM coupée d'internet et aucun d'eux ne voit le code. Pour les mettre à l'épreuve j'ai caché 25 défauts. Ils ont tous été détectés. La recette a aussi trouvé 11 vrais défauts sur des versions livrées que les 1 500 tests par scripts n'avaient pas vus.
 
 ### Stellantis
 
