@@ -2,7 +2,7 @@
 
 Ingénieur cybersécurité et IA générative, diplômé de CY Tech en 2026 après trois ans d'alternance chez Stellantis.
 
-Je conçois des logiciels que des agents IA développent. J'écris les spécifications et les règles qu'ils suivent. Avant chaque livraison je vérifie leur travail avec des tests et dans des environnements confinés.
+Je conçois des logiciels que des agents IA développent. Je définis le besoin et les règles qu'ils suivent. Avant chaque livraison je vérifie leur travail avec des tests et dans des environnements confinés.
 
 ## Projets
 
@@ -10,7 +10,7 @@ Je conçois des logiciels que des agents IA développent. J'écris les spécific
 
 Mes agents IA avaient besoin de la clé de mon GitHub pour travailler. Un agent piégé aurait pu l'envoyer à un inconnu. J'ai donc fait développer un programme qui la garde à leur place : ils travaillent comme avant sans jamais l'avoir. Il bloque aussi les actions les plus dangereuses. En trois jours il a traité 924 demandes sans les gêner.
 
-J'ai fixé le besoin et validé les limites. Claude a proposé les mécanismes puis des agents IA ont écrit le code en Go. Deux IA qui n'avaient pas écrit ce code ont ensuite cherché à contourner le proxy : elles ont trouvé quatre points faibles, tous corrigés le jour même. Le code est public sous licence MIT : [garde-cles](https://github.com/cycy958/garde-cles).
+J'ai fixé le besoin et validé les limites. Claude a proposé les mécanismes puis des agents IA ont écrit le code en Go. Deux modèles de Claude ont ensuite cherché à contourner le proxy : ils ont trouvé quatre points faibles, tous corrigés le jour même. Le code est public sous licence MIT : [garde-cles](https://github.com/cycy958/garde-cles).
 
 ### Lunero
 
